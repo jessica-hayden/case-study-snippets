@@ -12,7 +12,7 @@ Most of these are illustrative extracts of a specific pattern or decision, not f
 - **[open-redirect-guard](./open-redirect-guard)**: a post-login redirect guard, with the three versions and the tests that found the gaps in the first two
 - **[booking-sync-revisions-and-episodes](./booking-sync-revisions-and-episodes)**: revision numbers instead of content hashes as delivery keys, and grouping bookings into episodes, from a connector design I chose not to build
 
-Full write-ups are on my portfolio site: [jesshayden.netlify.app](https://jesshayden.netlify.app)
+Full write-ups are on my portfolio site: [portfolio.jesshayden.co.uk](https://portfolio.jesshayden.co.uk)
 
 ## About
 

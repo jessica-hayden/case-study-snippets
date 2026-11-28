@@ -32,4 +32,4 @@ It checks its own examples and prints `ok`.
 
 The first version of the design keyed delivery on content. A review found that a booking moved and moved back would be silently skipped. I would write that case as the first test, before any code.
 
-Full write-up: [Booking sync assurance](https://jesshayden.netlify.app/freelance/booking-sync-assurance)
+Full write-up: [Booking sync assurance](https://portfolio.jesshayden.co.uk/freelance/booking-sync-assurance)

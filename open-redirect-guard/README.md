@@ -36,4 +36,4 @@ npm test
 
 Start from the output. Decide what a safe return value looks like, test that, and work backwards. Write the list of bypass inputs first and treat it as the specification.
 
-Full write-up: [Engineering notes](https://jesshayden.netlify.app/freelance/engineering-notes), part 3.
+Full write-up: [Engineering notes](https://portfolio.jesshayden.co.uk/freelance/engineering-notes), part 3.
