@@ -16,4 +16,4 @@ Full write-ups are on my portfolio site: [jesshayden.netlify.app](https://jessha
 
 ## About
 
-Jess Hayden. Automation consultant and systems analyst. Contact: jz.hayden@icloud.com
+Jess Hayden. Automation consultant and systems analyst. Contact: jess@jesshayden.co.uk
